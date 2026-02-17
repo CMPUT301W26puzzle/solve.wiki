@@ -78,7 +78,46 @@ Stores the reference URL for the Event Poster |  
 Stores the Geolocation Requirement boolean |  
 Stores the unique Hash/ID used for QR generation
 
+# Waitlist & Lottery Logic
+## WaitlistController 
+Responsibilities | Collaborators
+-- | --
+Adds a user to an event's waitlist (validating geolocation if required) | WaitlistDB
+Removes a user from a waitlist | WaitlistDB
+The Lottery: Randomly samples N entrants from the "Waiting" pool to the "Selected" pool | Event
+Replacement: Moves a user from "Waiting" to "Selected" if a spot opens up | WaitlistDB
+Updates status of entrants (Waiting -> Selected -> Enrolled/Cancelled) | NotificationController
+Validates that the number of entrants does not exceed the optional limit | Event
 
+## WaitlistDB
+Responsibilities | Collaborators
+-- | --
+Maintains the sub-collection of entrants for a specific event | FirebaseConnector
+Updates the status field (e.g., "Selected", "Enrolled") of an entrant | UserProfile
+Fetches lists of entrants filtered by status (e.g., "Get all Cancelled users") |  
+Records the geolocation (lat/long) of an entrant when they join |
+
+## NotificationController
+Responsibilities | Collaborators
+-- | --
+Listens for status changes in WaitlistDB (e.g., user becomes "Selected") | WaitlistDB
+Sends system notifications to Entrants ("You won!", "You lost") | UserProfile
+Allows Organizers to send custom message blasts to specific groups | WaitlistDB
+
+# Administration
+## AdminDashboardActivity
+Responsibilities | Collaborators
+-- | --
+Displays lists of all Events, Profiles, and Images | AdminController
+Provides interface to delete violating items | EventDB
+Provides interface to wipe user profiles | ProfileDB
+
+AdminController
+Responsibilities | Collaborators
+-- | --
+Coordinate the removal of events (removing the Event doc and the Waitlist collection) | EventDB
+Coordinate the banning of users (removing Profile and scrubbing from Waitlists) | ProfileDB
+Browses and deletes images from storage | ImageController
 
 # Utilities
 ## ImageController
