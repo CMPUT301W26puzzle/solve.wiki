@@ -19,7 +19,7 @@ US 01.05.04 | As an entrant I want to know how many total entrants are on the wa
 US 01.05.05 | As an entrant I want to be informed about the criteria or guidelines for the lottery selection process. | 1 | Low
 US 01.06.01 | As an entrant I want to view event details within the app by scanning the promotional QR code. | 5 | Med
 US 01.06.02 | As an entrant I want to be able to be sign up for an event by from the event details. | 3 | Low
-US 01.07.01 | As an entrant I want to be identified by my device, so that I don't have to use a username and password. | 3
+US 01.07.01 | As an entrant I want to be identified by my device, so that I don't have to use a username and password. | 3 | Med
 
 ## 2. Organizer Stories 
 ID | User Story | SP | Risk
@@ -42,7 +42,7 @@ US 02.06.04 | As an organizer I want to cancel entrants that did not sign up for
 US 02.06.05 | As an organizer I want to export a final list of entrants who enrolled for the event in CSV format. | 5 | Med
 US 02.07.01 | As an organizer I want to send notifications to all entrants on the waiting list | 5 | Med
 US 02.07.02 | As an organizer I want to send notifications to all selected entrants | 3 | Low
-US 02.07.03 | As an organizer I want to send a notification to all cancelled entrants
+US 02.07.03 | As an organizer I want to send a notification to all cancelled entrants | 3 | Med
 
 ## 3. Admin Stories 
 ID | User Story | SP | Risk
