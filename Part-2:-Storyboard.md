@@ -12,3 +12,5 @@ Admin View:
 <img width="1721" alt="image" src="https://github.com/user-attachments/assets/ab943bc9-604e-4f1f-8536-fe7eb7fa2199" />
 
 # Story Board Use Case Flows:
+
+![Frame 1](https://github.com/user-attachments/assets/0236d7b3-efe1-4741-a44b-ccf7fb418fac)
