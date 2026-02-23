@@ -13,4 +13,5 @@ Admin View:
 
 # Story Board Use Case Flows:
 
-![Frame 1](https://github.com/user-attachments/assets/0236d7b3-efe1-4741-a44b-ccf7fb418fac)
+
+![Frame 1 (2)](https://github.com/user-attachments/assets/0f1b2ccb-d518-4b71-bf88-7a43758c6ad3)
