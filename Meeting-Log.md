@@ -47,7 +47,7 @@ Han:
 # Meeting 4 (Mar 12, 2026):
 Review work:
 Hayden:
-* US 01.01.01 DONE
+* US 01.01.01 <span style="color:green">sDONE</span>.
 * US 01.01.02 DONE
 * US 01.05.01 DONE
 * US 01.05.04 DONE
