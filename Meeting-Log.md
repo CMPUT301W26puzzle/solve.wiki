@@ -17,7 +17,7 @@ Members Present:
 * Jerry
 * Han
 ### Takeaways
-Discussed project part 3 requirements as well as which WOW factor requirement we should choose to do, go over project part 2 TA feedback: 
+Discussed project part 3 requirements as well as which WOW factor requirement we should choose to do, currently undecided. Went over project part 2 TA feedback: 
 #### Feedback:
 --- Product Backlog 
 + Requirements are numbered, tracked, and well organized. 
