@@ -6,6 +6,7 @@ Members Present:
 * Ruslan
 * Jerry
 * Han
+### Takeaways
 The team first meeting and first time meeting up with the TA, the team learned about the expectations of how the project for this clas should look like, project checkpoints and the expectations were also discussed.
 Discussed project part 2 requirements, Jerry will do CRC cards, Board/Backlog, Han and Hayden will do UI design and storyboarding.
 For the next meeting we are going to go over project 3 in more detail.
