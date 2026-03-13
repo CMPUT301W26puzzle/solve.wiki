@@ -19,8 +19,8 @@ Admin View:
 
 ![Frame 2](https://github.com/user-attachments/assets/20fa1963-9bbe-47b3-8a0f-6f5db27b07d3)
 
-
-# Half way check point Use Case Flow
+# Half way checkpoint Story Board Screen
+# Half way checkpoint Use Case Flow
 ![IMG_2802](https://github.com/user-attachments/assets/e303f68f-a5ee-4e6a-b907-5176d0d9709c)
 
 
