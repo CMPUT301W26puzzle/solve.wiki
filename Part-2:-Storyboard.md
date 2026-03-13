@@ -17,3 +17,9 @@ Admin View:
 ![Frame 1 (2)](https://github.com/user-attachments/assets/0f1b2ccb-d518-4b71-bf88-7a43758c6ad3)
 
 ![Frame 2](https://github.com/user-attachments/assets/20fa1963-9bbe-47b3-8a0f-6f5db27b07d3)
+
+
+# Half way check point Use Case Flow
+
+
+
