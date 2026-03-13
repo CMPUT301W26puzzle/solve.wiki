@@ -22,7 +22,7 @@ Discussed project part 3 requirements as well as which WOW factor requirement we
 --- Product Backlog \
 Requirements are numbered, tracked, and well organized. \
 Complete story point estimates. \
-Requirements noted for halfway checkpoint. 
+Requirements noted for halfway checkpoint. \
 --- UI Mockups & Storyboard \
 Mockups are clear, consistent, and complete. \
 --- CRC Cards & Object-Oriented Design \
