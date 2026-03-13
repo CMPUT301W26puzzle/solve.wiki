@@ -75,7 +75,7 @@ Jerry:
 * US 02.05.01 As an organizer I want to send a notification to chosen entrants to sign up for events.
 * US 02.05.02 As an organizer I want to set the system to sample a specified number of attendees to register for the event.
 * US 02.05.03 As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation.
-US 01.04.03 As an entrant I want to opt out of receiving notifications from organizers and admins
+* US 01.04.03 As an entrant I want to opt out of receiving notifications from organizers and admins
 
 Han:
 * US 02.04.01 As an organizer I want to upload an event poster to the event details page to provide visual information to entrants. 
