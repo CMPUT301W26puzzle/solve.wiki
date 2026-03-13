@@ -16,8 +16,19 @@ Members Present:
 * Ruslan
 * Jerry
 * Han
+### Takeaways
+Discussed project part 3 requirements as well as which WOW factor requirement we should choose to do, go over project part 2 TA feedback:
+---
+Product Backlog 
++ Requirements are numbered, tracked, and well organized. 
++ Complete story point estimates. + Requirements noted for halfway checkpoint. 
+--- UI Mockups & Storyboard 
++ Mockups are clear, consistent, and complete. 
+--- CRC Cards & Object-Oriented Design + Covers key classes. 
++ The design follows object-oriented principles. 
+--- Tool Practice 
++ Effective use of GitHub features
 
-Discussed project part 3 requirements
 # Meeting 3 (Mar 5, 2026):
 Members Present:
 * Aaron
