@@ -139,3 +139,14 @@ We should probably change how events are stored in the firebase so that they are
 We have mostly finished the halfway point.
 Next meeting would be a demo of project 3 for the TA.
 
+# Meeting 5 (Mar 19, 2026):
+Members Present:
+* Hayden
+* Mehrshad
+* Ruslan
+* Jerry
+* Han
+* Aaron
+
+### Takeaways:
+Demoed our part 3 project (24 user stories), issues found were merge conflicts, entrants not logging in upon opening app, and discussing what wow factors to use like to implement (likely 8)
