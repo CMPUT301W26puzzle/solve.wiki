@@ -150,3 +150,14 @@ Members Present:
 
 ### Takeaways:
 Demoed our part 3 project (24 user stories), issues found were merge conflicts, entrants not logging in upon opening app, and discussing what wow factors to use like to implement (likely 8)
+
+# Meeting 6 (Mar 26, 2026):
+Members Present:
+* Hayden
+* Mehrshad
+* Ruslan
+* Jerry
+* Han
+* Aaron
+
+### Takeaways:
