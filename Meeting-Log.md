@@ -161,3 +161,15 @@ Members Present:
 
 ### Takeaways:
 Discussed our timeline of completion for the remaining tasks in project part 4. Discussed format of the demo and how we can be prepared for that, having all devices running our app, and a backup video in the case of an emergency. Decided to save all admin functionality to be completed at the end, ensuring entrant and organizer functionalities are completed and tested first allowing for a simple merge of admin functionality after.
+
+# Meeting 7 (Apr 2, 2026):
+Members Present:
+* Mehrshad
+* Ruslan
+* Jerry
+* Han
+
+### Takeaways:
+3 minutes to present, 1 for setup, 1 for QA
+we need to prepare a backup video
+Everyone should be present for the demo and everyone needs to participate in the demo
