@@ -174,7 +174,7 @@ Members Present:
 we need to prepare a backup video
 Everyone should be present for the demo and everyone needs to participate in the demo
 
-Assignments:
+Assignments: \
 Jerry:
 * US 01.05.05
 * US 02.01.02
@@ -191,6 +191,68 @@ Jerry:
 * US 02.08.02
 * US 02.09.01
 * WOW Factor 8 Confirmation Ticket
+
+Aaron:
+* US 03.02.01
+* US 03.03.01
+* US 03.07.01
+
+Hayden:
+* US 01.05.01
+* US 01.05.06
+* US 01.05.07
+* US 03.09.01
+* US 03.10.01
+
+Mehrshad:
+* US 01.04.03
+* US 03.01.01
+* US 03.04.01
+* US 03.05.01
+* US 03.06.01
+* US 03.08.01
+
+Ruslan:
+* US 01.01.05
+* US 01.01.06
+* US 01.07.01
+* US 01.08.01
+* US 01.08.02
+
+Han:
+* US 01.09.01
+* US 02.06.01
+* US 02.06.02
+* US 02.06.03
+* US 02.06.04
+* US 02.06.05
+* US 02.09.01
+
+# Meeting 8 (Apr 6, 2026):
+Members Present:
+* Hayden
+* Mehrshad
+* Ruslan
+* Jerry
+* Han
+
+Review work: \
+Jerry:
+* US 01.05.05 DONE
+* US 02.01.02 DONE
+* US 02.01.03 DONE
+* US 02.06.01 DONE
+* US 02.06.02 DONE
+* US 02.06.03 DONE
+* US 02.06.04 DONE
+* US 02.06.05 DONE
+* US 02.07.01 DONE
+* US 02.07.02 DONE
+* US 02.07.03 DONE
+* US 02.08.01 DONE
+* US 02.08.02 DONE
+* US 02.09.01 DONE
+* WOW Factor 8 Confirmation Ticket DONE
 
 Aaron:
 * US 03.02.01
