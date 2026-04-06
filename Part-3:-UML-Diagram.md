@@ -1,3 +1,4 @@
 # UML diagram:
 _generated automatically using PlantUML_
-![cmput301UML](https://github.com/user-attachments/assets/11e26305-51c9-42bc-96ba-a5472f0b8ab3)
+
+![part4UML](https://github.com/user-attachments/assets/0e14d0d0-968f-4ebd-8436-942c5b5640df)
